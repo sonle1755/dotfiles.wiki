@@ -1,4 +1,4 @@
-### Neovim
+### [Neovim](https://github.com/neovim/neovim)
 
 Install [Neovim](https://github.com/neovim/neovim):
 ```
@@ -34,7 +34,7 @@ Fix all the problem in :checkhealth
 
 ---
 
-### Tmux
+### [Tmux](https://github.com/tmux/tmux)
 
 Create tmux config directory:
 ```
@@ -67,4 +67,23 @@ git clone https://github.com/tmux-plugins/tmux-prefix-highlight
 Go to this repository and run:  
 ```
 stow tmux -t ~/.config/tmux
+```
+
+---
+
+### [Rofi](https://github.com/davatorium/rofi)
+
+Make sure you have rofi installted or else run:
+```
+sudo pacman -S rofi
+```
+
+Create rofi config directory:
+```
+mkdir -p ~/.config/rofi
+```
+
+Go to this repository and run:
+```
+stow rofi -t ~/.config/rofi
 ```
