@@ -1,2 +1,2 @@
 ### Tmux
-![Tmux screenshot](https://github.com/sonle1755/dotfiles/blob/master/image/tmux-screenshot.png)
+![Tmux screenshot](https://github.com/sonle1755/dotfiles/blob/master/images/tmux-screenshot.png)
