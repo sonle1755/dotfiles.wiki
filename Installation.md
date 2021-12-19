@@ -1,4 +1,4 @@
-## Tmux
+### Tmux
 
 Create tmux config directory:
 ```
