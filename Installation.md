@@ -1,4 +1,4 @@
-### [Neovim](https://github.com/neovim/neovim)
+### Neovim
 
 Install [Neovim](https://github.com/neovim/neovim):
 ```
@@ -34,7 +34,7 @@ Fix all the problem in :checkhealth
 
 ---
 
-### [Tmux](https://github.com/tmux/tmux)
+### Tmux
 
 Create tmux config directory:
 ```
@@ -71,7 +71,7 @@ stow tmux -t ~/.config/tmux
 
 ---
 
-### [Rofi](https://github.com/davatorium/rofi)
+### Rofi
 
 Make sure you have rofi installted or else run:
 ```
