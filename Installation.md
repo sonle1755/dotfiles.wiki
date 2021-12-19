@@ -1,3 +1,39 @@
+### Neovim
+
+Install [Neovim](https://github.com/neovim/neovim):
+```
+sudo pacman -Syy neovim
+```
+
+Install plugin/package manager ([packer.nvim](https://github.com/wbthomason/packer.nvim):
+```
+sudo pacman -Syy nvim-packer-git
+```
+
+Create neovim config directory:
+```
+mkdir -p ~/.config/nvim
+```
+
+Go to this repository an run:
+```
+stow neovim -t ~/.config/nvim
+```
+
+Open neovim and run:
+```
+:PackerSync
+```
+
+Additional step for [markdown-preview.nvim](https://github.com/iamcco/markdown-preview.nvim)):
+```
+:call mkdp#util#install()
+```
+
+Fix all the problem in :checkhealth 
+
+---
+
 ### Tmux
 
 Create tmux config directory:
